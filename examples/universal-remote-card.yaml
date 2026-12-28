@@ -1,6 +1,6 @@
 # Hisense VIDAA — Universal Remote Card
 #
-# Requirements: HACS → Universal Remote Card
+# Requirements: HACS in Home Assistant <2026.11, >=2026.11 users use the Marketplace → Universal Remote Card
 # Replace entity IDs with your TV entities.
 #
 # Generic Remote only ships a few built-in source shortcuts (e.g. tv, netflix).
